@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Tasnim &amp; Sharif — Nikkah Ceremony</title>
+<meta name="description" content="You are invited to the Nikkah ceremony of Tasnim &amp; Sharif, Sunday 03 January 2027, Surya Gardens, Rajahmundry.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tasnim &amp; Sharif — Nikkah Ceremony">
+<meta property="og:description" content="Sunday, 03 January 2027 · Surya Gardens, Rajahmundry">
+<meta property="og:image" content="https://zw-tasnim-sharif.pages.dev/assets/og-preview.jpg">
+<meta property="og:image:secure_url" content="https://zw-tasnim-sharif.pages.dev/assets/og-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://zw-tasnim-sharif.pages.dev/">
+<meta property="og:image:alt" content="Tasnim &amp; Sharif Nikkah invitation">
+<meta name="twitter:title" content="Tasnim &amp; Sharif — Nikkah Ceremony">
+<meta name="twitter:description" content="Sunday, 03 January 2027 · Surya Gardens, Rajahmundry">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zw-tasnim-sharif.pages.dev/assets/og-preview.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+
+<style>
+/* ============================================================
+   T&S — DESIGN TOKENS
+   ============================================================ */
+:root{
+  --ivory:#FAF6EF;
+  --cream:#F7F2EA;
+  --gold:#C89B3C;
+  --gold-soft: rgba(200,155,60,0.32);
+  --gold-deep:#B88732;
+  --blush:#F8D7D9;
+  --blush-deep: #E9A9B0;
+  --rose:#B76E79;
+  --charcoal:#2B2620;
+  --charcoal-soft: rgba(43,38,32,0.62);
+  --paper: #FFFDF9;
+  --line: rgba(43,38,32,0.12);
+
+  --display: 'Cormorant Garamond', serif;
+  --deco: 'Playfair Display', serif;
+  --body: 'Poppins', sans-serif;
+  --arabic: 'Amiri', serif;
+
+  --ease-lux: cubic-bezier(.16,.84,.44,1);
+  --dur-slow: 1.4s;
+  --dur-med: .9s;
+}
+
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:auto; height:100%;}
+body{
+  font-family: var(--body);
+  background: var(--cream);
+  color: var(--charcoal);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  margin: 0; padding: 0;
+}
+img{max-width:100%; display:block;}
+button{font-family:inherit; cursor:pointer; background:none; border:none;}
+a{color:inherit; text-decoration:none;}
+::selection{background: var(--gold-soft); color:var(--charcoal);}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.001ms !important; transition-duration:.001ms !important;}
+}
+
+.paper-texture{ position:relative; }
+.paper-texture::before{
+  content:"";
+  position:absolute; inset:0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(200,155,60,0.06), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(248,215,217,0.35), transparent 50%);
+  pointer-events:none;
+}
+
+.eyebrow{
+  font-family: var(--body);
+  font-size: 11px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--rose);
+  font-weight: 500;
+}
+.section-title{
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+  color: var(--charcoal);
+  line-height: 1.1;
+}
+.container{ max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+
+.gold-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:clamp(6px,2vw,10px);
+  padding: clamp(12px,3.2vw,17px) clamp(20px,4.5vw,42px);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  font-family: var(--body);
+  font-size: clamp(9px,2.4vw,12px);
+  letter-spacing: clamp(0.12em,0.5vw,0.2em); 
+  text-transform: uppercase;
+  color: var(--charcoal);
+  background: linear-gradient(180deg, rgba(200,155,60,0.1), rgba(200,155,60,0));
+  position: relative; overflow: hidden;
+  max-width: 100%; 
+  white-space: nowrap;
+  text-align: center; 
+  line-height: 1.4;
+  transition: color .5s var(--ease-lux), box-shadow .5s var(--ease-lux), transform .3s var(--ease-lux);
+  box-shadow: 0 0 0 rgba(200,155,60,0);
+}
+@media (max-width: 480px){
+  .gold-btn{ 
+    padding: 11px 18px; 
+    font-size: 9px; 
+    letter-spacing: 0.12em;
+    gap: 5px;
+  }
+  .gold-btn svg{ 
+    width: 12px !important; 
+    height: 12px !important; 
+  }
+}
+.gold-btn::before{
+  content:""; position:absolute; inset:0;
+  background: linear-gradient(120deg, var(--gold-deep), var(--gold), var(--gold-deep));
+  background-size: 220% 100%;
+  transform: translateY(101%);
+  transition: transform .5s var(--ease-lux);
+  z-index:0;
+}
+.gold-btn span{position:relative; z-index:1; display:inline-flex; align-items:center; gap:8px;}
+.gold-btn:hover::before{ transform: translateY(0); animation: shine-sweep 1.6s linear infinite; }
+.gold-btn:hover{ color: var(--ivory); box-shadow: 0 10px 32px rgba(200,155,60,0.4); transform: translateY(-2px);}
+@keyframes shine-sweep{ 0%{background-position:0% 0;} 100%{background-position:220% 0;} }
+
+.flourish{ display:block; margin:18px auto; opacity:.85; }
+
+/* ============================================================
+   OPENING SCREEN
+   ============================================================ */
+#opening{
+  position: fixed; inset: 0; z-index: 999;
+  background: #1a1108;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+}
+#opening-video{
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center;
+}
+@keyframes open-hint-pulse{
+  0%,100%{ opacity:1; transform: translateY(0); }
+  50%{ opacity:.5; transform: translateY(4px); }
+}
+@keyframes ring-pulse{
+  0%{ opacity:.8; transform: scale(1); }
+  70%{ opacity:0; transform: scale(1.6); }
+  100%{ opacity:0; transform: scale(1.6); }
+}
+#tap-hint{
+  position: absolute; inset: 0; z-index: 3;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: clamp(14px, 3vw, 20px); pointer-events: none;
+  transition: opacity 0.6s ease;
+}
+#tap-hint .tap-ring{
+  width: clamp(72px, 20vw, 96px); height: clamp(72px, 20vw, 96px);
+  border-radius: 50%; border: 1.5px solid rgba(200,155,60,0.85);
+  position: relative; display: flex; align-items: center; justify-content: center;
+  animation: tap-ring-breathe 2.4s ease-in-out infinite;
+}
+#tap-hint .tap-ring::before{
+  content:""; position: absolute; inset: -14px; border-radius: 50%;
+  border: 1px solid rgba(200,155,60,0.3); animation: ring-pulse 2.2s ease-out infinite;
+}
+#tap-hint .tap-ring::after{
+  content:""; position: absolute; inset: -28px; border-radius: 50%;
+  border: 1px solid rgba(200,155,60,0.12); animation: ring-pulse 2.2s ease-out infinite 0.4s;
+}
+#tap-hint .tap-ring svg{ width: clamp(22px, 6vw, 30px); height: clamp(22px, 6vw, 30px); margin-left: 4px; }
+#tap-hint .tap-label{
+  font-family: var(--body); font-size: clamp(10px, 2.6vw, 12px);
+  letter-spacing: 0.35em; text-transform: uppercase;
+  color: rgba(250,246,239,0.9); text-shadow: 0 1px 10px rgba(0,0,0,0.7);
+  animation: open-hint-pulse 2.4s ease-in-out infinite;
+}
+@keyframes tap-ring-breathe{
+  0%,100%{ transform: scale(1); box-shadow: 0 0 0 0 rgba(200,155,60,0); }
+  50%{ transform: scale(1.06); box-shadow: 0 0 18px 4px rgba(200,155,60,0.18); }
+}
+#tap-hint.hidden{ opacity: 0; }
+#petal-layer{ position: fixed; inset:0; pointer-events:none; z-index: 5; overflow:hidden; }
+.petal{ position:absolute; top:-5%; opacity:.55; will-change: transform; }
+#sparkle-layer{ position: fixed; inset:0; pointer-events:none; z-index: 4; overflow:hidden; }
+.sparkle{ position:absolute; border-radius:50%; background: var(--gold); opacity:0; }
+
+/* ============================================================
+   MUSIC CONTROL
+   ============================================================ */
+#music-control{
+  position: fixed; bottom: 26px; right: 26px; z-index: 1000;
+  width: 54px; height:54px; border-radius:50%;
+  background: rgba(255,253,249,0.85); backdrop-filter: blur(10px);
+  border: 1px solid var(--gold-soft);
+  display:flex; align-items:center; justify-content:center;
+  box-shadow: 0 10px 30px rgba(43,38,32,0.14);
+  opacity:0; transform: translateY(20px);
+  transition: opacity .6s var(--ease-lux), transform .6s var(--ease-lux), box-shadow .3s ease;
+}
+#music-control.visible{ opacity:1; transform: translateY(0); }
+#music-control:hover{ box-shadow: 0 14px 36px rgba(200,155,60,0.32); }
+#music-control svg{ width:20px; height:20px; }
+#music-control.needs-tap{ animation: musicPulse 1.6s ease-in-out infinite; }
+@keyframes musicPulse{
+  0%,100%{ box-shadow: 0 10px 30px rgba(43,38,32,0.14); }
+  50%{ box-shadow: 0 0 0 10px rgba(200,155,60,0.25); }
+}
+.disc{ animation: spin 6s linear infinite; animation-play-state: paused; transform-origin:center; }
+.disc.spinning{ animation-play-state: running; }
+@keyframes spin{ to{ transform: rotate(360deg);} }
+
+/* ============================================================
+   BANNER SECTIONS (full artwork)
+   ============================================================ */
+.banner-section{ position: relative; width: 100%; line-height: 0; overflow: hidden; background: var(--ivory); }
+.banner-img{ width: 100%; height: auto; display: block; }
+/* keep the tall portrait invitation-card artwork from stretching edge-to-edge
+   (and becoming huge / pushing the page down) on tablets & desktop */
+@media (min-width: 640px){
+  .banner-section{ max-width: 640px; margin: 0 auto; box-shadow: 0 30px 80px rgba(43,38,32,0.12); }
+  #footer.banner-section{ max-width: none; box-shadow: none; }
+}
+.banner-overlay-card{
+  position: absolute; left: 50%; bottom: 6%; transform: translateX(-50%);
+  z-index: 3; display: flex; justify-content: center; width: 100%; padding: 0 6%;
+}
+.hero-overlay-card{ bottom: 6%; }
+.hero-overlay-card .hero-countdown{
+  display:flex; align-items:center; justify-content:center; gap: clamp(6px,1.6vw,16px);
+  background: rgba(255,253,249,0.82); backdrop-filter: blur(6px);
+  border: 1px solid var(--gold-soft); border-radius: 16px;
+  padding: clamp(8px,1.6vw,12px) clamp(10px,3vw,26px);
+  box-shadow: 0 10px 30px rgba(43,38,32,0.14); max-width: 100%;
+}
+.hero-overlay-card .hc-unit{ text-align:center; min-width: clamp(30px,8vw,42px); }
+.hero-overlay-card .hc-num{
+  font-family: var(--display); font-weight:600; font-size: clamp(1rem,3.4vw,1.8rem);
+  color: var(--charcoal); line-height:1;
+}
+.hero-overlay-card .hc-label{
+  font-family: var(--body); font-size: clamp(7px,1.6vw,9px); letter-spacing:0.15em;
+  text-transform:uppercase; color: var(--rose); margin-top:4px; white-space: nowrap;
+}
+.hero-overlay-card .hc-sep{ font-family: var(--display); color: var(--gold); font-size: clamp(0.9rem,2.6vw,1.2rem); }
+.map-overlay-card{ bottom: 5%; }
+.details-overlay-card{ bottom: 4%; }
+
+.scroll-cue{
+  position:absolute; bottom: 32px; left:50%; transform: translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:10px;
+  font-family: var(--body); font-size:11px; font-weight: 700;
+  letter-spacing:0.4em; text-transform:uppercase;
+  color: rgba(255,253,249,1);
+  text-shadow: 0 0 12px rgba(0,0,0,0.8), 0 2px 4px rgba(0,0,0,0.6);
+  z-index: 4;
+}
+.scroll-cue .scroll-arrow{
+  width: 32px; height: 32px;
+  border-right: 2.5px solid rgba(255,253,249,1);
+  border-bottom: 2.5px solid rgba(255,253,249,1);
+  transform: rotate(45deg);
+  animation: arrow-bounce 1.6s ease-in-out infinite;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.6));
+}
+.scroll-cue .scroll-arrow-2{
+  width: 32px; height: 32px;
+  border-right: 2.5px solid rgba(255,253,249,0.55);
+  border-bottom: 2.5px solid rgba(255,253,249,0.55);
+  transform: rotate(45deg) translateY(-8px);
+  animation: arrow-bounce 1.6s ease-in-out infinite 0.2s;
+  margin-top: -24px;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.6));
+}
+@keyframes arrow-bounce{
+  0%,100%{ opacity:1; transform: rotate(45deg) translateY(0); }
+  50%{ opacity:0.4; transform: rotate(45deg) translateY(5px); }
+}
+
+/* ============================================================
+   GENERIC SECTION
+   ============================================================ */
+.section{ position: relative; padding: 120px 0; }
+.section-head{ text-align:center; margin-bottom: 64px; }
+
+/* ============================================================
+   COUPLE NAMES
+   ============================================================ */
+#couple{ background: var(--ivory); }
+.couple-arabic{
+  font-family: var(--arabic);
+  font-size: clamp(1.4rem, 3.6vw, 2rem);
+  color: var(--gold-deep);
+  text-align:center;
+  margin-bottom: 22px;
+  opacity:0; transform: translateY(20px);
+}
+.couple-wrap{ text-align:center; max-width: 720px; margin: 0 auto; }
+.couple-sub{
+  font-family: var(--body); font-weight:300; font-size: 13px; letter-spacing:0.06em;
+  color: var(--charcoal-soft); line-height:1.9; max-width: 440px; margin: 0 auto 34px;
+  opacity:0; transform: translateY(20px);
+}
+.couple-names{
+  font-family: var(--display); font-weight:500;
+  font-size: clamp(2.6rem, 9vw, 4.6rem); line-height: 1.15; color: var(--charcoal);
+  opacity:0; transform: translateY(30px);
+}
+.couple-amp{
+  display:block; color: var(--gold); font-size: 0.4em; margin: 10px 0;
+  font-family: var(--deco); opacity:0; transform: translateY(20px) scale(.8);
+}
+.couple-role{
+  font-family: var(--body); font-size: 11px; letter-spacing:0.3em; text-transform:uppercase;
+  color: var(--rose); margin-top: 30px; opacity:0; transform: translateY(20px);
+}
+
+/* ============================================================
+   DETAILS
+   ============================================================ */
+.details-countdown{
+  display: flex; justify-content: center; margin-bottom: 50px;
+}
+.details-countdown .hero-countdown{
+  display:flex; align-items:center; justify-content:center; gap: clamp(8px,2vw,16px);
+  background: rgba(255,253,249,0.82); backdrop-filter: blur(6px);
+  border: 1px solid var(--gold-soft); border-radius: 16px;
+  padding: clamp(12px,2vw,16px) clamp(16px,4vw,32px);
+  box-shadow: 0 10px 30px rgba(43,38,32,0.14); max-width: 100%;
+}
+.details-grid{ display:grid; grid-template-columns: 1fr; gap: 26px; max-width: 900px; margin: 0 auto; }
+@media(min-width:760px){ .details-grid{ grid-template-columns: repeat(2, 1fr); } }
+.detail-card{
+  background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
+  padding: 44px 28px; text-align:center; opacity:0; transform: translateY(40px);
+  transition: box-shadow .4s ease, transform .4s ease;
+}
+.detail-card:hover{ box-shadow: 0 20px 50px rgba(200,155,60,0.16); transform: translateY(-6px); }
+.detail-icon{ color: var(--gold); margin-bottom:18px; }
+.detail-icon svg{ width:30px; height:30px; margin:0 auto; }
+.detail-label{ font-family: var(--body); font-size:10px; letter-spacing:0.25em; text-transform:uppercase; color: var(--rose); margin-bottom: 12px; }
+.detail-main{ font-family: var(--display); font-size: 1.6rem; font-weight:500; }
+.detail-sub{ font-family: var(--body); font-weight:300; font-size: 13px; color: var(--charcoal-soft); margin-top: 6px; }
+.map-cta{ text-align:center; margin-top: 50px; }
+.detail-divider{ width: 90px; height: 1px; background: var(--gold-soft); margin: 16px auto 0; }
+
+/* ============================================================
+   GOOGLE MAP EMBED
+   ============================================================ */
+.map-embed-wrap{
+  max-width: 900px; margin: 0 auto; border-radius: 14px; overflow:hidden;
+  border: 1px solid var(--line); box-shadow: 0 30px 70px rgba(43,38,32,0.1);
+  position: relative; opacity:0; transform: translateY(40px);
+}
+.map-embed-wrap iframe{ width:100%; height: 400px; border:0; display:block; }
+.map-pin-badge{
+  position:absolute; top: 20px; left: 20px;
+  background: rgba(255,253,249,0.92); backdrop-filter: blur(6px);
+  border: 1px solid var(--gold-soft); border-radius: 10px;
+  padding: 14px 20px; box-shadow: 0 10px 30px rgba(43,38,32,0.12);
+  font-family: var(--display); font-size: 1.05rem; font-weight:500;
+  display:flex; align-items:center; gap:10px;
+}
+.map-pin-badge svg{ width:20px; height:20px; color: var(--gold); flex-shrink:0; animation: pin-bounce 2.4s ease-in-out infinite; }
+@keyframes pin-bounce{ 0%,100%{ transform: translateY(0);} 50%{ transform: translateY(-4px);} }
+
+/* ============================================================
+   TIMELINE
+   ============================================================ */
+#timeline{ background: var(--cream); }
+.timeline{ position:relative; max-width: 620px; margin: 0 auto; padding-left: 46px; }
+.timeline::before{
+  content:""; position:absolute; left:12px; top:6px; bottom:6px; width:1px;
+  background: linear-gradient(var(--gold-soft), var(--gold), var(--gold-soft));
+}
+.tl-item{ position:relative; padding-bottom: 58px; opacity:0; transform: translateX(-30px); }
+.tl-item:last-child{ padding-bottom:0; }
+.tl-dot{
+  position:absolute; left:-46px; top:2px; width:26px; height:26px; border-radius:50%;
+  background: var(--paper); border: 1px solid var(--gold);
+  display:flex; align-items:center; justify-content:center;
+}
+.tl-dot svg{ width:13px; height:13px; color: var(--gold); }
+.tl-time{ font-family: var(--body); font-size: 10px; letter-spacing:0.25em; text-transform:uppercase; color: var(--rose); margin-bottom: 6px; }
+.tl-title{ font-family: var(--display); font-size: 1.6rem; font-weight:500; margin-bottom: 6px; }
+.tl-desc{ font-family: var(--body); font-weight:300; font-size: 13.5px; line-height:1.8; color: var(--charcoal-soft); max-width: 440px; }
+
+/* ============================================================
+   GALLERY
+   ============================================================ */
+#gallery{ background: var(--ivory); }
+.masonry{ columns: 2; column-gap: 16px; max-width: 1000px; margin: 0 auto; }
+@media(min-width:760px){ .masonry{ columns:3; } }
+.masonry-item{
+  break-inside: avoid; margin-bottom: 16px; border-radius: 8px; overflow:hidden; position:relative;
+  cursor: default; background: linear-gradient(150deg, var(--paper), var(--blush) 180%);
+  border: 1px solid var(--line); opacity:0; transform: translateY(30px);
+}
+.masonry-item img{ width:100%; display:block; transition: transform .7s var(--ease-lux); }
+.masonry-item.has-photo{ cursor: zoom-in; }
+.masonry-item.has-photo:hover img{ transform: scale(1.06); }
+.masonry-fallback{
+  aspect-ratio: 1/1.15; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:12px; color: var(--gold);
+}
+.masonry-fallback svg{ width:34px; opacity:.75; }
+.masonry-fallback span{ font-family:var(--body); font-size:9px; letter-spacing:0.15em; text-transform:uppercase; color:var(--charcoal-soft); text-align:center; padding:0 16px; }
+.masonry-overlay{
+  position:absolute; inset:0; background: linear-gradient(180deg, transparent 60%, rgba(43,38,32,0.5));
+  opacity:0; transition: opacity .4s ease; display:flex; align-items:flex-end; justify-content:center; padding-bottom:16px;
+}
+.masonry-item.has-photo:hover .masonry-overlay{ opacity:1; }
+.masonry-overlay svg{ width:22px; color: var(--ivory); }
+
+#lightbox{
+  position:fixed; inset:0; z-index:200; background: rgba(43,38,32,0.94);
+  display:none; align-items:center; justify-content:center; padding: 40px;
+}
+#lightbox.open{ display:flex; }
+#lightbox img{ max-width: 100%; max-height: 82vh; border-radius: 4px; box-shadow: 0 30px 80px rgba(0,0,0,0.5); }
+#lightbox .lb-close{
+  position:absolute; top:24px; right:24px; color: var(--ivory); width:46px; height:46px; border-radius:50%;
+  border: 1px solid rgba(255,255,255,0.3); display:flex; align-items:center; justify-content:center;
+  transition: background .3s ease;
+}
+#lightbox .lb-close:hover{ background: rgba(255,255,255,0.1); }
+#lightbox svg{ width:18px; height:18px; }
+
+/* ============================================================
+   BLESSINGS
+   ============================================================ */
+#blessings{ background: var(--cream); text-align:center; }
+.blessing-card{
+  max-width: 700px; margin: 0 auto; padding: 20px; opacity:0; transform: translateY(30px);
+}
+.blessing-mark{ font-family: var(--deco); font-size: 3rem; color: var(--gold); line-height:.5; margin-bottom: 18px; }
+.blessing-quote{
+  font-family: var(--display); font-style: italic; font-weight: 400;
+  font-size: clamp(1.4rem, 3.4vw, 2rem); line-height: 1.6; color: var(--charcoal);
+}
+.blessing-attr{ font-family: var(--body); font-size: 11px; letter-spacing:0.25em; text-transform:uppercase; color: var(--rose); margin-top: 26px; }
+
+/* ============================================================
+   RSVP
+   ============================================================ */
+#rsvp{ background: var(--ivory); }
+.rsvp-wrap{
+  max-width: 620px; margin: 0 auto;
+  background: rgba(255,253,249,0.7); backdrop-filter: blur(14px);
+  border: 1px solid var(--gold-soft); border-radius: 16px; padding: 56px 34px;
+  box-shadow: 0 30px 70px rgba(43,38,32,0.1); opacity:0; transform: translateY(40px);
+}
+.form-row{ margin-bottom: 24px; }
+.form-row label{ display:block; font-family: var(--body); font-size: 10px; letter-spacing:0.2em; text-transform:uppercase; color: var(--rose); margin-bottom: 10px; }
+.form-row input, .form-row select, .form-row textarea{
+  width:100%; padding: 14px 4px; border:none; border-bottom: 1px solid var(--line); background: transparent;
+  font-family: var(--body); font-size: 14px; color: var(--charcoal); outline:none; transition: border-color .3s ease;
+}
+.form-row input:focus, .form-row select:focus, .form-row textarea:focus{ border-color: var(--gold); }
+.form-row textarea{ resize: vertical; min-height: 90px; }
+.attend-toggle{ display:flex; gap:14px; flex-wrap: wrap; }
+.attend-toggle button{
+  flex:1; min-width: 140px; padding: clamp(10px,2.6vw,14px); border: 1px solid var(--line); border-radius: 8px;
+  font-family: var(--body); font-size: clamp(10px,2.4vw,12px); letter-spacing:0.1em; text-transform:uppercase;
+  color: var(--charcoal-soft); transition: all .3s ease;
+}
+.attend-toggle button.active{ border-color: var(--gold); color: var(--charcoal); background: rgba(200,155,60,0.1); }
+.rsvp-actions{ display:flex; flex-direction:column; gap:14px; margin-top: 34px; align-items:center; }
+.whatsapp-link{
+  font-family: var(--body); font-size: clamp(10px,2.4vw,12px); letter-spacing:0.15em; text-transform:uppercase;
+  color: var(--rose); border-bottom: 1px solid var(--rose); padding-bottom: 2px; text-align: center; transition: opacity .3s ease;
+  display:inline-flex; align-items:center; gap:8px;
+}
+.whatsapp-link:hover{ opacity:.65; }
+.rsvp-msg{ text-align:center; font-family: var(--display); font-style:italic; font-size: 1.1rem; color: var(--gold-deep); margin-top: 20px; display:none; }
+.rsvp-msg.show{ display:block; }
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+#footer{
+  background: var(--cream); color: var(--charcoal); text-align:center; position:relative;
+  line-height: 0; font-size: 0; display: block; margin: 0; padding: 0; overflow: hidden;
+}
+#footer .banner-img{ vertical-align: bottom; display: block; width: 100%; height: auto; margin: 0; padding: 0; }
+.footer-credit{
+  position: absolute; left: 50%; bottom: 4%; transform: translateX(-50%);
+  font-family: var(--body); font-size: 10px; letter-spacing:0.2em; text-transform:uppercase;
+  color: rgba(43,38,32,0.55); z-index: 3; white-space: nowrap; line-height: 1;
+}
+.zt-credit{
+  display:inline-flex; align-items:center; gap:5px; color:#8A6424; font-size:10px; letter-spacing:0.18em;
+  padding:6px 12px; border-radius:999px; background:rgba(255,250,244,0.72); text-decoration:none;
+}
+.zt-credit svg{ color:#8A6424; flex:none; }
+.couple-parent{
+  display:block; font-family: var(--body); font-weight:300; font-size: 12px; letter-spacing:0.08em;
+  color: var(--charcoal-soft); line-height:1.6; margin-top: 6px;
+}
+
+.will-fade{ opacity:0; }
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+@media (max-width: 600px){
+  .container{ padding: 0 18px; }
+  .section{ padding: 68px 0; }
+  .section-head{ margin-bottom: 42px; }
+  .section-title{ font-size: clamp(1.9rem, 8vw, 2.6rem); }
+
+  .hero-overlay-card{ bottom: 4%; }
+  .hero-overlay-card .hero-countdown{ gap: 6px; padding: 8px 10px; }
+  .hc-unit{ min-width: 40px; }
+
+  .details-countdown{ margin-bottom: 32px; }
+  .details-countdown .hero-countdown{ gap: 6px; padding: 10px 14px; }
+
+  .couple-names{ font-size: clamp(2.1rem, 11vw, 2.8rem); }
+  .couple-arabic{ font-size: 1.3rem; }
+
+  .details-grid{ gap: 16px; }
+  .detail-card{ padding: 32px 20px; }
+  .detail-main{ font-size: 1.3rem; }
+
+  .map-embed-wrap iframe{ height: 280px; }
+  .map-pin-badge{ font-size: .85rem; padding: 9px 12px; top: 10px; left: 10px; max-width: calc(100% - 20px); }
+  .map-pin-badge svg{ width: 16px; height: 16px; }
+
+  .timeline{ padding-left: 38px; }
+  .tl-dot{ left: -38px; width: 22px; height:22px; }
+  .tl-title{ font-size: 1.4rem; }
+  .tl-item{ padding-bottom: 42px; }
+
+  .masonry{ columns: 2; }
+
+  .blessing-quote{ font-size: 1.25rem; }
+
+  .rsvp-wrap{ padding: 36px 18px; }
+  .attend-toggle{ flex-direction: column; gap: 10px; }
+
+  #music-control{ width: 46px; height: 46px; bottom: 18px; right: 18px; }
+
+  #lightbox{ padding: 16px; }
+  #lightbox .lb-close{ top: 12px; right: 12px; }
+  #lightbox img{ max-height: 70vh; }
+}
+@media (max-width: 380px){
+  .couple-names{ font-size: clamp(1.9rem, 13vw, 2.4rem); }
+}
+
+/* ============================================================
+   MOBILE SCROLL-SNAP — each section as a page on mobile
+   ============================================================ */
+@media (max-width: 640px){
+  html{
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+  }
+  #site > section,
+  #site > div.section {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  /* Banner sections fill the viewport height */
+  .banner-section{
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+  .banner-section .banner-img{
+    flex: 1;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+  }
+  /* Regular sections also snap */
+  .section{
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+html, body{ background: var(--cream); }
+footer#footer{ display: block; margin: 0; padding: 0; }
+footer#footer img{ display: block; }
+
+/* ============================================================
+   COUNTDOWN — better mobile sizing
+   ============================================================ */
+.details-countdown .hc-num{
+  font-family: var(--display); font-weight: 600;
+  font-size: clamp(1.5rem, 7vw, 2.4rem);
+  color: var(--charcoal); line-height: 1;
+}
+.details-countdown .hc-label{
+  font-family: var(--body); font-size: clamp(8px, 2vw, 10px);
+  letter-spacing: 0.15em; text-transform: uppercase; color: var(--rose); margin-top: 4px;
+}
+.details-countdown .hc-sep{
+  font-family: var(--display); color: var(--gold);
+  font-size: clamp(1.2rem, 5vw, 1.8rem); line-height: 1;
+}
+.details-countdown .hc-unit{
+  text-align: center; min-width: clamp(38px, 10vw, 56px);
+}
+@media (max-width: 400px){
+  .details-countdown .hero-countdown{ padding: 10px 10px; gap: 4px; }
+  .details-countdown .hc-unit{ min-width: 32px; }
+}
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     OPENING SCREEN
+========================================================== -->
+<div id="opening">
+  <video id="opening-video" playsinline preload="metadata" muted poster="assets/video-poster.jpg">
+    <source src="opening-video.mp4" type="video/mp4">
+  </video>
+  <div id="tap-hint">
+    <div class="tap-ring">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 4L20 12L6 20V4Z" fill="rgba(200,155,60,0.92)"/>
+      </svg>
+    </div>
+    <span class="tap-label">Tap to Open</span>
+  </div>
+</div>
+
+<!-- ambient petal & sparkle layers -->
+<div id="petal-layer"></div>
+<div id="sparkle-layer"></div>
+
+<!-- music control -->
+<button id="music-control" aria-label="Toggle music">
+  <svg class="disc" id="discIcon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="12" cy="12" r="9" stroke="#C89B3C" stroke-width="1.3"/>
+    <circle cx="12" cy="12" r="2.4" fill="#C89B3C"/>
+  </svg>
+</button>
+
+<!-- =========================================================
+     MAIN SITE
+========================================================== -->
+<div id="site">
+
+  <!-- 1. HERO -->
+  <section id="hero" class="banner-section">
+    <img class="banner-img" src="assets/hero.png" alt="Tasnim and Sharif Nikkah invitation">
+    <!-- Countdown Timer - Commented out from hero
+    <div class="banner-overlay-card hero-overlay-card" data-fade>
+      <div class="hero-countdown">
+        <div class="hc-unit"><div class="hc-num" id="hc-days">--</div><div class="hc-label">Days</div></div>
+        <div class="hc-sep">:</div>
+        <div class="hc-unit"><div class="hc-num" id="hc-hours">--</div><div class="hc-label">Hours</div></div>
+        <div class="hc-sep">:</div>
+        <div class="hc-unit"><div class="hc-num" id="hc-mins">--</div><div class="hc-label">Mins</div></div>
+        <div class="hc-sep">:</div>
+        <div class="hc-unit"><div class="hc-num" id="hc-secs">--</div><div class="hc-label">Secs</div></div>
+      </div>
+    </div>
+    -->
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+      <div class="scroll-arrow-2"></div>
+    </div>
+  </section>
+
+  <!-- 2. COUPLE NAMES -->
+  <section class="section paper-texture" id="couple">
+    <div class="container couple-wrap">
+      <div class="couple-arabic" data-fade>بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+      <p class="couple-sub" data-fade>Together with our families, we request the honour<br class="hide-mobile"> of your presence at our Nikkah Ceremony</p>
+      <h2 class="couple-names" data-fade>
+        Tasnim
+        <span class="couple-parent">D/O Shaik Baba (Late) &amp; Rahamathunnisa</span>
+        <span class="couple-amp" data-fade>♡</span>
+        Sharif
+        <span class="couple-parent">S/O Oresala Musthaque Ahmed (Late)</span>
+      </h2>
+      <div class="couple-role" data-fade>Nikkah Ceremony &nbsp;·&nbsp; Sunday, 03 January 2027</div>
+    </div>
+  </section>
+
+  <!-- 3. WEDDING DETAILS -->
+
+  <section class="section paper-texture" id="details">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Join Us</div>
+        <h2 class="section-title">Wedding Details</h2>
+        <div class="detail-divider"></div>
+      </div>
+      
+      <!-- Countdown Timer -->
+      <div class="details-countdown" data-fade>
+        <div class="hero-countdown">
+          <div class="hc-unit"><div class="hc-num" id="hc-days">--</div><div class="hc-label">Days</div></div>
+          <div class="hc-sep">:</div>
+          <div class="hc-unit"><div class="hc-num" id="hc-hours">--</div><div class="hc-label">Hours</div></div>
+          <div class="hc-sep">:</div>
+          <div class="hc-unit"><div class="hc-num" id="hc-mins">--</div><div class="hc-label">Mins</div></div>
+          <div class="hc-sep">:</div>
+          <div class="hc-unit"><div class="hc-num" id="hc-secs">--</div><div class="hc-label">Secs</div></div>
+        </div>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-card" data-fade>
+          <div class="detail-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="#C89B3C" stroke-width="1.3"/><path d="M3 10H21" stroke="#C89B3C" stroke-width="1.3"/><path d="M8 3V7M16 3V7" stroke="#C89B3C" stroke-width="1.3" stroke-linecap="round"/></svg></div>
+          <div class="detail-label">Date</div>
+          <div class="detail-main">Sunday</div>
+          <div class="detail-sub">03 January 2027</div>
+        </div>
+        <!-- Time Card - Commented out for now
+        <div class="detail-card" data-fade>
+          <div class="detail-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#C89B3C" stroke-width="1.3"/><path d="M12 7V12L15.5 14" stroke="#C89B3C" stroke-width="1.3" stroke-linecap="round"/></svg></div>
+          <div class="detail-label">Time</div>
+          <div class="detail-main">04:00 PM</div>
+          <div class="detail-sub">Onwards</div>
+        </div>
+        -->
+        <div class="detail-card" data-fade>
+          <div class="detail-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22C12 22 19 14.6 19 9.5C19 5.36 15.64 2 12 2C8.36 2 5 5.36 5 9.5C5 14.6 12 22 12 22Z" stroke="#C89B3C" stroke-width="1.3"/><circle cx="12" cy="9.5" r="2.5" stroke="#C89B3C" stroke-width="1.3"/></svg></div>
+          <div class="detail-label">Venue</div>
+          <div class="detail-main">Surya Gardens</div>
+          <div class="detail-sub">Rajahmundry, Andhra Pradesh</div>
+        </div>
+      </div>
+      <div class="map-cta" data-fade>
+        <a class="gold-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Surya+Gardens+Rajahmundry" target="_blank" rel="noopener">
+          <span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 22C12 22 19 14.6 19 9.5C19 5.36 15.64 2 12 2C8.36 2 5 5.36 5 9.5C5 14.6 12 22 12 22Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            View Location
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. LOCATION / MAP -->
+  <section class="banner-section" id="location">
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Surya+Gardens+Rajahmundry" target="_blank" rel="noopener" style="display: block; cursor: pointer;">
+      <img class="banner-img" src="assets/Location.png" alt="Surya Gardens, Rajahmundry location map - Click to open in Google Maps">
+    </a>
+  </section>
+
+  <!-- 5. TIMELINE -->
+  <section class="section" id="timeline-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">The Day's Journey</div>
+        <h2 class="section-title">Event Timeline</h2>
+        <div class="detail-divider"></div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item" data-fade>
+          <div class="tl-dot"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2L14.5 9H21.5L15.5 13.5L18 20.5L12 16L6 20.5L8.5 13.5L2.5 9H9.5L12 2Z" fill="currentColor"/></svg></div>
+          <div class="tl-title">Arrival of Guests</div>
+          <div class="tl-desc">Warm welcome and refreshments as our beloved guests begin to arrive at Surya Gardens.</div>
+        </div>
+        <div class="tl-item" data-fade>
+          <div class="tl-dot"><svg viewBox="0 0 24 24" fill="none"><circle cx="8" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="tl-title">Nikkah Ceremony</div>
+          <div class="tl-desc">The sacred union of Tasnim &amp; Sharif, blessed by both families.</div>
+        </div>
+        <div class="tl-item" data-fade>
+          <div class="tl-dot"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10H20M4 10C4 10 5 4 12 4C19 4 20 10 20 10M4 10L3 20H21L20 10" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <div class="tl-title">Dinner</div>
+          <div class="tl-desc">A festive banquet celebrating the newly wed couple with family and friends.</div>
+        </div>
+        <div class="tl-item" data-fade>
+          <div class="tl-dot"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12.5" r="3.5" stroke="currentColor" stroke-width="1.5"/><path d="M8 6L9.5 3.5H14.5L16 6" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <div class="tl-title">Photo Session</div>
+          <div class="tl-desc">Cherished moments captured with the newlyweds — join us for a photograph!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BLESSINGS -->
+  <section class="section" id="blessings">
+    <div class="container">
+      <div class="blessing-card" data-fade>
+        <div class="blessing-mark">"</div>
+        <div class="blessing-quote">Your presence and blessings will make our special day even more memorable.</div>
+        <div class="blessing-attr">— Tasnim &amp; Sharif</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. RSVP — currently disabled. Remove the surrounding comment markers below to re-enable.
+  <section class="section paper-texture" id="rsvp">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Kindly Respond</div>
+        <h2 class="section-title">RSVP</h2>
+        <div class="detail-divider"></div>
+      </div>
+      <div class="rsvp-wrap" data-fade>
+        <form id="rsvpForm">
+          <div class="form-row">
+            <label for="rsvpName">Name</label>
+            <input type="text" id="rsvpName" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-row">
+            <label for="rsvpPhone">Phone</label>
+            <input type="tel" id="rsvpPhone" name="phone" placeholder="Your phone number" required>
+          </div>
+          <div class="form-row">
+            <label for="rsvpGuests">Number of Guests</label>
+            <input type="number" id="rsvpGuests" name="guests" min="1" max="10" value="1" required>
+          </div>
+          <div class="form-row">
+            <label>Will You Attend?</label>
+            <div class="attend-toggle" id="attendToggle">
+              <button type="button" class="active" data-value="Joyfully Accepts">Joyfully Accepts</button>
+              <button type="button" data-value="Regretfully Declines">Regretfully Declines</button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="rsvpMessage">Message (optional)</label>
+            <textarea id="rsvpMessage" name="message" placeholder="Leave a wish for the couple..."></textarea>
+          </div>
+          <div class="rsvp-actions">
+            <button type="submit" class="gold-btn"><span>Send RSVP</span></button>
+            <a class="whatsapp-link" id="whatsappLink" href="#" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.9-1.3C8.4 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.5 13.5 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/></svg>
+              Or RSVP via WhatsApp
+            </a>
+          </div>
+          <div class="rsvp-msg" id="rsvpMsg">Jazak Allah Khair! Your RSVP has been noted with love. 🤍</div>
+        </form>
+      </div>
+    </div>
+  </section>
+  -->
+
+</div>
+
+<!-- FOOTER -->
+<footer id="footer" class="banner-section">
+  <img class="banner-img" src="assets/footer.jpg" alt="Be our guest — thank you">
+  <a class="footer-credit zt-credit" href="https://wa.me/918075988090?text=Hi%20Zetron%20Tech!%20I%20saw%20this%20digital%20wedding%20invitation%20and%20I'd%20like%20to%20know%20more%20about%20your%20wedding%20cards." target="_blank" rel="noopener">Crafted by <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.9-1.3C8.4 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.5 13.5 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5z"/><path d="M16.6 13.9c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.3-.9 2.1.1.9.4 1.8 1 2.6 1.1 1.6 2.4 2.9 4.1 3.7.5.2.9.4 1.4.5.5.2 1 .2 1.6.1.6-.1 1.2-.5 1.5-1 .2-.4.2-.8.2-1.1-.1-.1-.3-.2-.5-.3z"/></svg> Zetron Tech</a>
+</footer>
+
+<audio id="bgMusic" src="assets/song.mp3" loop preload="auto"></audio>
+
+<script>
+/* ============================================================
+   CONFIGURATION — edit this single object to re-theme for a
+   future couple: change names, dates, venue and map link only.
+   ============================================================ */
+window.WEDDING_CONFIG = {
+  couple: {
+    brideName: "Tasnim",
+    groomName: "Sharif",
+    monogram: "T&S"
+  },
+  event: {
+    dateISO: "2027-01-03T11:00:00+05:30",
+    venueName: "Surya Gardens",
+    venueAddress: "Rajahmundry, Andhra Pradesh",
+    googleMapsUrl: "https://www.google.com/maps/search/?api=1&amp;query=Surya+Gardens+Rajahmundry"
+  },
+  rsvp: {
+    whatsappNumber: "919999999999" // digits only, country code first — update to the couple's number
+  }
+};
+</script>
+
+<script>
+(function(){
+  "use strict";
+  const CFG = window.WEDDING_CONFIG;
+
+  /* ---------------- countdown ---------------- */
+  const target = new Date(CFG.event.dateISO).getTime();
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function tickCountdown(){
+    const now = Date.now();
+    const diff = Math.max(0, target - now);
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('hc-days').textContent = d;
+    document.getElementById('hc-hours').textContent = pad(h);
+    document.getElementById('hc-mins').textContent = pad(m);
+    document.getElementById('hc-secs').textContent = pad(s);
+  }
+  tickCountdown();
+  setInterval(tickCountdown, 1000);
+
+  /* ---------------- floating petals ---------------- */
+  const petalLayer = document.getElementById('petal-layer');
+  function makePetal(){
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    p.setAttribute('viewBox','0 0 20 20');
+    p.setAttribute('class','petal');
+    p.innerHTML = `<path d="M10 1C13 5 19 7 19 12C19 16 15 19 10 19C5 19 1 16 1 12C1 7 7 5 10 1Z" fill="${Math.random() > 0.5 ? '#C89B3C' : '#F0AAB2'}" opacity="0.5"/>`;
+    const size = 8 + Math.random()*14;
+    p.style.width = size+'px';
+    p.style.height = size+'px';
+    p.style.left = Math.random()*100+'%';
+    petalLayer.appendChild(p);
+    const duration = 14 + Math.random()*10;
+    const drift = (Math.random()-0.5)*160;
+    if(window.gsap){
+      gsap.fromTo(p, { y: -40, rotate: 0, opacity:.6 }, {
+        y: window.innerHeight + 60, x: `+=${drift}`,
+        rotate: 360*(Math.random() > 0.5 ? 1 : -1), opacity: 0,
+        duration: duration, ease: 'none',
+        onComplete: () => p.remove()
+      });
+    } else { p.remove(); }
+  }
+  let petalInterval = null;
+
+  /* ---------------- sparkle particles ---------------- */
+  const sparkleLayer = document.getElementById('sparkle-layer');
+  function makeSparkle(){
+    const s = document.createElement('div');
+    s.className = 'sparkle';
+    const size = 2 + Math.random()*3;
+    s.style.width = size+'px';
+    s.style.height = size+'px';
+    s.style.left = Math.random()*100+'%';
+    s.style.top = Math.random()*100+'%';
+    sparkleLayer.appendChild(s);
+    if(window.gsap){
+      gsap.fromTo(s, { opacity:0, scale:0 }, {
+        opacity:.9, scale:1, duration: 1.2, ease:'power1.out',
+        onComplete: () => {
+          gsap.to(s, { opacity:0, scale:0, duration:1.2, ease:'power1.in', onComplete:()=>s.remove() });
+        }
+      });
+    } else { s.remove(); }
+  }
+  let sparkleInterval = null;
+
+  /* ---------------- music control ---------------- */
+  const audio = document.getElementById('bgMusic');
+  const musicBtn = document.getElementById('music-control');
+  const disc = document.getElementById('discIcon');
+  let isPlaying = false;
+  audio.volume = 0.45;
+  let retryAttached = false;
+
+  function startMusic(){
+    const p = audio.play();
+    if(!p || !p.then){ isPlaying = true; disc.classList.add('spinning'); musicBtn.classList.remove('needs-tap'); return; }
+    p.then(() => {
+      isPlaying = true; disc.classList.add('spinning'); musicBtn.classList.remove('needs-tap');
+    }).catch(() => {
+      isPlaying = false; disc.classList.remove('spinning'); musicBtn.classList.add('needs-tap');
+      attachAutoRetry();
+    });
+  }
+  function attachAutoRetry(){
+    if(retryAttached) return;
+    retryAttached = true;
+    const tryAgain = () => {
+      if(isPlaying){
+        document.removeEventListener('click', tryAgain);
+        document.removeEventListener('touchend', tryAgain);
+        document.removeEventListener('scroll', tryAgain);
+        retryAttached = false; return;
+      }
+      audio.play().then(() => {
+        isPlaying = true; disc.classList.add('spinning'); musicBtn.classList.remove('needs-tap');
+        document.removeEventListener('click', tryAgain);
+        document.removeEventListener('touchend', tryAgain);
+        document.removeEventListener('scroll', tryAgain);
+        retryAttached = false;
+      }).catch(() => {});
+    };
+    document.addEventListener('click', tryAgain);
+    document.addEventListener('touchend', tryAgain, { passive: true });
+    document.addEventListener('scroll', tryAgain, { passive: true });
+  }
+  musicBtn.addEventListener('click', () => {
+    if(isPlaying){
+      audio.pause(); isPlaying = false; disc.classList.remove('spinning');
+    } else {
+      audio.play().then(() => {
+        isPlaying = true; disc.classList.add('spinning'); musicBtn.classList.remove('needs-tap');
+      }).catch(() => { musicBtn.classList.add('needs-tap'); });
+    }
+  });
+
+  /* ---------------- opening → main reveal ---------------- */
+  const opening = document.getElementById('opening');
+  const openingVideo = document.getElementById('opening-video');
+  const tapHint = document.getElementById('tap-hint');
+  let opened = false;
+
+  /* Show pulsing indicator — music will start on first user tap (browser autoplay policy) */
+  musicBtn.classList.add('needs-tap');
+
+  function onTouchEnd(e){ e.preventDefault(); openInvitation(); }
+
+  function openInvitation(){
+    if(opened) return;
+    opened = true;
+    tapHint.classList.add('hidden');
+    document.removeEventListener('click', openInvitation);
+    document.removeEventListener('touchend', onTouchEnd);
+
+    try {
+      /* Play a short welcome chime using Web Audio */
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      [[880, 0], [1108, 0.04], [1318, 0.09]].forEach(([freq, delay]) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.type = 'sine'; osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0, ctx.currentTime + delay);
+        gain.gain.linearRampToValueAtTime(0.38, ctx.currentTime + delay + 0.01);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + delay + 2.2);
+        osc.start(ctx.currentTime + delay); osc.stop(ctx.currentTime + delay + 2.2);
+      });
+    } catch(e) { /* chime not critical */ }
+
+    /* Start background music using simple audio API — reliable across all browsers & mobile */
+    audio.volume = 0;
+    audio.play().then(() => {
+      isPlaying = true;
+      disc.classList.add('spinning');
+      musicBtn.classList.remove('needs-tap');
+      /* Fade volume up from 0 to 0.45 over 1.5s */
+      let vol = 0;
+      const fadeIn = setInterval(() => {
+        vol = Math.min(vol + 0.03, 0.45);
+        audio.volume = vol;
+        if(vol >= 0.45) clearInterval(fadeIn);
+      }, 100);
+    }).catch(() => {
+      musicBtn.classList.add('needs-tap');
+      attachAutoRetry();
+    });
+
+    /* Keep video muted, only play background music */
+    openingVideo.muted = true;
+    let started = false;
+    const fallbackTimer = setTimeout(() => { if(!started) completeOpening(); }, 4000);
+    openingVideo.addEventListener('playing', function onPlaying(){
+      started = true; clearTimeout(fallbackTimer);
+      openingVideo.removeEventListener('playing', onPlaying);
+    });
+    openingVideo.play().catch((err) => {
+      openingVideo.load();
+      openingVideo.play().catch((err2) => { clearTimeout(fallbackTimer); completeOpening(); });
+    });
+    document.getElementById('music-control').classList.add('visible');
+  }
+
+  document.addEventListener('click', openInvitation);
+  document.addEventListener('touchend', onTouchEnd, { passive: false });
+  openingVideo.addEventListener('ended', completeOpening);
+
+  function completeOpening(){
+    /* Video is already muted, no need to fade its volume */
+    if(!isPlaying){ startMusic(); }
+    if(window.gsap){
+      gsap.to(opening, {
+        opacity: 0, duration: 0.9, ease: 'power2.inOut',
+        onComplete: () => {
+          opening.style.display = 'none';
+          initSiteAnimations();
+          document.getElementById('music-control').classList.add('visible');
+          petalInterval = setInterval(makePetal, 900);
+          sparkleInterval = setInterval(makeSparkle, 700);
+          for(let i = 0; i < 4; i++) setTimeout(makePetal, i * 250);
+        }
+      });
+    } else { opening.style.display = 'none'; initSiteAnimations(); }
+  }
+
+  /* ---------------- scroll animations ---------------- */
+  let siteInited = false;
+  function initSiteAnimations(){
+    if(siteInited) return;
+    siteInited = true;
+
+    if(window.Lenis){
+      const lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+      function raf(time){ lenis.raf(time); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+      if(window.gsap && window.ScrollTrigger){
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((time) => { lenis.raf(time * 1000); });
+        gsap.ticker.lagSmoothing(0);
+      }
+    }
+    if(!window.gsap || !window.ScrollTrigger) return;
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.timeline({ delay: .1 })
+      .to('#hero [data-fade]', { opacity:1, y:0, duration:1.1, stagger:.15, ease:'power3.out' });
+    gsap.set('#hero [data-fade]', { y: 30 });
+
+    document.querySelectorAll('.section [data-fade], .detail-card, .rsvp-wrap, .map-embed-wrap, .masonry-item, .tl-item, .blessing-card').forEach(el => {
+      gsap.fromTo(el, { opacity:0, y:40 }, {
+        opacity:1, y:0, duration:1, ease:'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 88%' }
+      });
+    });
+
+    gsap.utils.toArray('.tl-item').forEach((el) => {
+      gsap.fromTo(el, { opacity:0, x:-30 }, {
+        opacity:1, x:0, duration:.9, ease:'power3.out',
+        scrollTrigger: { trigger: el, start:'top 88%' }
+      });
+    });
+
+    gsap.utils.toArray('.banner-overlay-card').forEach((el) => {
+      gsap.fromTo(el, { opacity:0, y:20 }, {
+        opacity:1, y:0, duration:1, ease:'power3.out',
+        scrollTrigger: { trigger: el, start:'top 90%' }
+      });
+    });
+  }
+
+  /* ---------------- gallery lightbox (only runs if gallery/lightbox markup is present) ---------------- */
+  const lightbox = document.getElementById('lightbox');
+  if(lightbox){
+    const lightboxImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('.masonry-item.has-photo img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('open');
+      });
+    });
+    const lbClose = document.querySelector('.lb-close');
+    if(lbClose) lbClose.addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => { if(e.target === lightbox) lightbox.classList.remove('open'); });
+  }
+
+  /* ---------------- RSVP form (only runs if RSVP markup is present/uncommented) ---------------- */
+  const attendToggle = document.getElementById('attendToggle');
+  if(attendToggle){
+    let attendValue = 'Joyfully Accepts';
+    attendToggle.addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if(!btn) return;
+      attendToggle.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      attendValue = btn.dataset.value;
+    });
+
+    const rsvpForm = document.getElementById('rsvpForm');
+    const rsvpMsg = document.getElementById('rsvpMsg');
+    const whatsappLink = document.getElementById('whatsappLink');
+
+    function buildWhatsappHref(){
+      const name = document.getElementById('rsvpName').value || 'Guest';
+      const guests = document.getElementById('rsvpGuests').value || '1';
+      const message = document.getElementById('rsvpMessage').value || '';
+      const text = `Assalamu Alaikum! I am ${name}, and I RSVP "${attendValue}" for the Nikkah of Tasnim & Sharif on 03 January 2027. Number of guests: ${guests}. ${message}`;
+      return `https://wa.me/${CFG.rsvp.whatsappNumber}?text=${encodeURIComponent(text)}`;
+    }
+    whatsappLink.addEventListener('click', () => { whatsappLink.href = buildWhatsappHref(); });
+
+    rsvpForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      rsvpMsg.classList.add('show');
+      rsvpForm.querySelectorAll('input, textarea, button').forEach(el => el.style.opacity = '0.7');
+      setTimeout(() => {
+        window.open(buildWhatsappHref(), '_blank', 'noopener');
+      }, 500);
+    });
+  }
+
+})();
+</script>
+</body>
+</html>
